@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestionnaire de Factures - Export</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 min-h-screen py-8">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <h1 class="text-3xl font-bold text-center mb-8 text-gray-800">
+        Gestionnaire de Factures
+      </h1>
+
+      <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+        <h2 class="text-xl font-semibold mb-4 text-gray-700">
+          Ajouter une facture
+        </h2>
+        <form id="dataForm" class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Client</label
+              >
+              <input
+                type="text"
+                id="Client"
+                name="Client"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Date d'émission</label
+              >
+              <input
+                type="text"
+                id="Date d'émission"
+                name="Date d'émission"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div class="md:col-span-2">
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Conditions de paiement</label
+              >
+              <textarea
+                id="Conditions de paiement"
+                name="Conditions de paiement"
+                rows="2"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              ></textarea>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >FODEC</label
+              >
+              <input
+                type="text"
+                id="fodec"
+                name="fodec"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Ligne de produits</label
+              >
+              <input
+                type="text"
+                id="Ligne de produits"
+                name="Ligne de produits"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Montant en lettres</label
+              >
+              <input
+                type="text"
+                id="Montant en lettres"
+                name="Montant en lettres"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Numéro de document</label
+              >
+              <input
+                type="text"
+                id="Numéro de document"
+                name="Numéro de document"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Remise</label
+              >
+              <input
+                type="text"
+                id="Remise"
+                name="Remise"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Remise inclue</label
+              >
+              <input
+                type="text"
+                id="Remise inclue"
+                name="Remise inclue"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Reste à payer</label
+              >
+              <input
+                type="text"
+                id="Reste à payer"
+                name="Reste à payer"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Timbre</label
+              >
+              <input
+                type="text"
+                id="timbre"
+                name="timbre"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Total HT</label
+              >
+              <input
+                type="text"
+                id="Total HT"
+                name="Total HT"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Total TTC</label
+              >
+              <input
+                type="text"
+                id="Total TTC"
+                name="Total TTC"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >Total TVA</label
+              >
+              <input
+                type="text"
+                id="Total TVA"
+                name="Total TVA"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >TVA inclue</label
+              >
+              <input
+                type="text"
+                id="TVA inclue"
+                name="TVA inclue"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1"
+                >État de facture</label
+              >
+              <input
+                type="text"
+                id="État de facture"
+                name="État de facture"
+                class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+          </div>
+          <button
+            type="submit"
+            class="w-full bg-blue-500 text-white py-2 px-4 rounded-md hover:bg-blue-600 transition duration-200 font-medium"
+          >
+            Ajouter la facture
+          </button>
+        </form>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+        <div class="flex justify-between items-center mb-4">
+          <h2 class="text-xl font-semibold text-gray-700">
+            Factures enregistrées
+          </h2>
+          <button
+            id="clearBtn"
+            class="bg-red-500 text-white py-1 px-3 rounded-md hover:bg-red-600 transition duration-200 text-sm"
+          >
+            Tout supprimer
+          </button>
+        </div>
+        <div id="dataList" class="space-y-2">
+          <p class="text-gray-500 text-center py-4">
+            Aucune facture pour le moment
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg p-6">
+        <h2 class="text-xl font-semibold mb-4 text-gray-700">
+          Télécharger les données
+        </h2>
+        <div class="flex flex-wrap gap-3">
+          <button
+            id="exportXML"
+            class="flex-1 bg-green-500 text-white py-3 px-4 rounded-md hover:bg-green-600 transition duration-200 font-medium"
+          >
+            📄 Télécharger XML
+          </button>
+          <button
+            id="exportCSV"
+            class="flex-1 bg-blue-500 text-white py-3 px-4 rounded-md hover:bg-blue-600 transition duration-200 font-medium"
+          >
+            📊 Télécharger CSV
+          </button>
+          <button
+            id="exportPDF"
+            class="flex-1 bg-red-500 text-white py-3 px-4 rounded-md hover:bg-red-600 transition duration-200 font-medium"
+          >
+            📑 Télécharger PDF
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const API_BASE = "http://localhost:3000/api";
+
+      async function loadData() {
+        try {
+          const response = await fetch(`${API_BASE}/data`);
+          const result = await response.json();
+          displayData(result.data);
+        } catch (error) {
+          console.error("Erreur lors du chargement:", error);
+        }
+      }
+
+      function displayData(data) {
+        const dataList = document.getElementById("dataList");
+
+        if (!data || data.length === 0) {
+          dataList.innerHTML =
+            '<p class="text-gray-500 text-center py-4">Aucune facture pour le moment</p>';
+          return;
+        }
+
+        dataList.innerHTML = data
+          .map(
+            (item) => `
+                <div class="border border-gray-200 rounded-md p-3 hover:bg-gray-50 transition duration-200">
+                    <div class="flex justify-between items-start">
+                        <div class="flex-1">
+                            <p class="font-semibold text-gray-800">${
+                              item.Client || "N/A"
+                            }</p>
+                            <p class="text-sm text-gray-600">Numéro: ${
+                              item["Numéro de document"] || "N/A"
+                            }</p>
+                            <p class="text-sm text-gray-500">Date: ${
+                              item["Date d'émission"] || "N/A"
+                            } | Total TTC: ${item["Total TTC"] || "N/A"}</p>
+                            <p class="text-sm text-gray-500">État: ${
+                              item["État de facture"] || "N/A"
+                            }</p>
+                        </div>
+                        <span class="text-xs text-gray-400">ID: ${
+                          item.id
+                        }</span>
+                    </div>
+                </div>
+            `
+          )
+          .join("");
+      }
+
+      document
+        .getElementById("dataForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const formData = new FormData(e.target);
+          const data = Object.fromEntries(formData.entries());
+
+          Object.keys(data).forEach((key) => {
+            if (data[key] === "") {
+              delete data[key];
+            }
+          });
+
+          try {
+            const response = await fetch(`${API_BASE}/data`, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(data),
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+              e.target.reset();
+              await loadData();
+            } else {
+              alert("Erreur: " + result.error);
+            }
+          } catch (error) {
+            console.error("Erreur:", error);
+            alert("Erreur lors de l'ajout de la facture");
+          }
+        });
+
+      document
+        .getElementById("clearBtn")
+        .addEventListener("click", async () => {
+          if (
+            !confirm("Êtes-vous sûr de vouloir supprimer toutes les données ?")
+          ) {
+            return;
+          }
+
+          try {
+            const response = await fetch(`${API_BASE}/data`, {
+              method: "DELETE",
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+              await loadData();
+            }
+          } catch (error) {
+            console.error("Erreur:", error);
+            alert("Erreur lors de la suppression");
+          }
+        });
+
+      async function downloadExport(format) {
+        try {
+          const response = await fetch(`${API_BASE}/export/${format}`);
+
+          if (!response.ok) {
+            const error = await response.json();
+            alert(
+              "Erreur: " +
+                (error.error || "Impossible de télécharger le fichier")
+            );
+            return;
+          }
+
+          const blob = await response.blob();
+          const url = window.URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = `export_${Date.now()}.${format}`;
+          document.body.appendChild(a);
+          a.click();
+          window.URL.revokeObjectURL(url);
+          document.body.removeChild(a);
+        } catch (error) {
+          console.error("Erreur:", error);
+          alert("Erreur lors du téléchargement");
+        }
+      }
+
+      document
+        .getElementById("exportXML")
+        .addEventListener("click", () => downloadExport("xml"));
+      document
+        .getElementById("exportCSV")
+        .addEventListener("click", () => downloadExport("csv"));
+      document
+        .getElementById("exportPDF")
+        .addEventListener("click", () => downloadExport("pdf"));
+
+      document
+        .getElementById("importCSV")
+        .addEventListener("click", async () => {
+          const csvText = document.getElementById("csvImport").value.trim();
+
+          if (!csvText) {
+            alert("Veuillez coller du contenu CSV");
+            return;
+          }
+
+          try {
+            const response = await fetch(`${API_BASE}/import/csv`, {
+              method: "POST",
+              headers: {
+                "Content-Type": "text/plain; charset=utf-8",
+              },
+              body: csvText,
+            });
+
+            const result = await response.json();
+
+            if (result.success) {
+              document.getElementById("csvImport").value = "";
+              alert(`${result.count} facture(s) importée(s) avec succès!`);
+              await loadData();
+            } else {
+              alert("Erreur: " + result.error);
+            }
+          } catch (error) {
+            console.error("Erreur:", error);
+            alert("Erreur lors de l'import CSV");
+          }
+        });
+
+      loadData();
+    </script>
+  </body>
+</html>
